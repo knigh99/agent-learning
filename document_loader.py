@@ -95,20 +95,20 @@ class DocumentLoader:
             json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-if __name__ == "__main__":
-    loader = DocumentLoader()
+# if __name__ == "__main__":
+#     loader = DocumentLoader()
 
-    input_dir = "data/raw_docs"
-    output_path = "data/processed/paragraphs.json"
+#     input_dir = "data/raw_docs"
+#     output_path = "data/processed/paragraphs.json"
 
-    paragraphs = loader.load_documents(input_dir)
-    loader.save_to_json(paragraphs, output_path)
+#     paragraphs = loader.load_documents(input_dir)
+#     loader.save_to_json(paragraphs, output_path)
 
-    print(f"读取完成，共得到 {len(paragraphs)} 个段落")
-    print(f"结果已保存到: {output_path}")
+#     print(f"读取完成，共得到 {len(paragraphs)} 个段落")
+#     print(f"结果已保存到: {output_path}")
 
-    for p in paragraphs[:5]:
-        print("-" * 50)
-        print(f"文档: {p.file_name}")
-        print(f"段落编号: {p.paragraph_id}")
-        print(f"内容预览: {p.text[:100]}")
+#     for p in paragraphs[:5]:
+#         print("-" * 50)
+#         print(f"文档: {p.file_name}")
+#         print(f"段落编号: {p.paragraph_id}")
+#         print(f"内容预览: {p.text[:100]}")
